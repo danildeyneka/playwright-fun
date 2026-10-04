@@ -75,7 +75,7 @@ export async function respondOnVacancy(page: Page): Promise<VacancyResponse> {
 	await coverLetterBtnExtra.waitFor({
 		state: 'visible',
 		timeout: 1500
-	});
+	}).catch(() => false);
 	await coverLetterBtnExtra.click();
 	
 	// заполняем и отправляем сопровод
