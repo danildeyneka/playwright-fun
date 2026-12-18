@@ -1,5 +1,6 @@
 export const STATUSES = {
 	SUCCESS: 'success',
+	VIEWED: 'viewed',
 	FAILURE: 'failure'
 };
 
